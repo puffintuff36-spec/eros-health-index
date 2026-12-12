@@ -1,5 +1,5 @@
 window.EROS_DATA = {
-  "generated_at": "2026-12-11T01:38:27.206488+00:00",
+  "generated_at": "2026-12-12T01:36:56.666367+00:00",
   "title": "Eros Health Index",
   "subtitle": "A transparent prototype for tracking embodied connection, synthetic substitution, relational reciprocity, and generativity.",
   "metrics": [
@@ -838,7 +838,7 @@ window.EROS_DATA = {
     "description": "One category-balanced daily digital-pressure signal derived from a private stratified basket and Tranco rank histories. Absolute popularity dominates; a smaller own-history trend term and conservative novelty/intensity/interaction/extremity weighting add resolution. The pressure line shows aggregate GOON movement; the muted ribbon visualizes the middle 50% of adjusted domain pressure. Higher is worse for Eros; individual domains and ranks are not published.",
     "source_name": "Tranco",
     "source_url": "https://tranco-list.eu/api_documentation",
-    "last_updated": "2026-12-10T00:00:00Z",
+    "last_updated": "2026-12-11T00:00:00Z",
     "basket_size": 21,
     "domains_reporting": 21,
     "categories_reporting": 4,
@@ -2473,19 +2473,19 @@ window.EROS_DATA = {
       },
       {
         "timestamp": "2026-11-02T00:00:00Z",
-        "open": 49.49,
-        "high": 52.72,
+        "open": 49.48,
+        "high": 52.73,
         "low": 43.96,
-        "close": 49.49,
-        "value": 49.49,
+        "close": 49.48,
+        "value": 49.48,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-11-03T00:00:00Z",
-        "open": 49.49,
-        "high": 52.73,
-        "low": 44.0,
+        "open": 49.48,
+        "high": 52.72,
+        "low": 43.99,
         "close": 49.49,
         "value": 49.49,
         "coverage": 21,
@@ -2496,15 +2496,15 @@ window.EROS_DATA = {
         "open": 49.49,
         "high": 52.69,
         "low": 44.13,
-        "close": 49.48,
-        "value": 49.48,
+        "close": 49.47,
+        "value": 49.47,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-11-05T00:00:00Z",
-        "open": 49.48,
-        "high": 52.67,
+        "open": 49.47,
+        "high": 52.69,
         "low": 44.16,
         "close": 49.48,
         "value": 49.48,
@@ -2515,7 +2515,7 @@ window.EROS_DATA = {
         "timestamp": "2026-11-06T00:00:00Z",
         "open": 49.48,
         "high": 52.66,
-        "low": 44.17,
+        "low": 44.16,
         "close": 49.48,
         "value": 49.48,
         "coverage": 21,
@@ -2524,8 +2524,8 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-07T00:00:00Z",
         "open": 49.48,
-        "high": 52.62,
-        "low": 44.17,
+        "high": 52.63,
+        "low": 44.16,
         "close": 49.44,
         "value": 49.44,
         "coverage": 21,
@@ -2534,16 +2534,16 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-08T00:00:00Z",
         "open": 49.44,
-        "high": 52.67,
+        "high": 52.69,
         "low": 44.26,
-        "close": 49.46,
-        "value": 49.46,
+        "close": 49.45,
+        "value": 49.45,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-11-09T00:00:00Z",
-        "open": 49.46,
+        "open": 49.45,
         "high": 52.66,
         "low": 44.35,
         "close": 49.44,
@@ -2554,7 +2554,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-10T00:00:00Z",
         "open": 49.44,
-        "high": 52.6,
+        "high": 52.62,
         "low": 44.41,
         "close": 49.41,
         "value": 49.41,
@@ -2564,7 +2564,17 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-11T00:00:00Z",
         "open": 49.41,
-        "high": 52.62,
+        "high": 52.64,
+        "low": 44.46,
+        "close": 49.4,
+        "value": 49.4,
+        "coverage": 21,
+        "category_coverage": 4
+      },
+      {
+        "timestamp": "2026-11-12T00:00:00Z",
+        "open": 49.4,
+        "high": 52.66,
         "low": 44.46,
         "close": 49.41,
         "value": 49.41,
@@ -2572,19 +2582,9 @@ window.EROS_DATA = {
         "category_coverage": 4
       },
       {
-        "timestamp": "2026-11-12T00:00:00Z",
-        "open": 49.41,
-        "high": 52.66,
-        "low": 44.47,
-        "close": 49.42,
-        "value": 49.42,
-        "coverage": 21,
-        "category_coverage": 4
-      },
-      {
         "timestamp": "2026-11-13T00:00:00Z",
-        "open": 49.42,
-        "high": 52.64,
+        "open": 49.41,
+        "high": 52.65,
         "low": 44.37,
         "close": 49.39,
         "value": 49.39,
@@ -2594,16 +2594,16 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-14T00:00:00Z",
         "open": 49.39,
-        "high": 52.69,
+        "high": 52.71,
         "low": 44.27,
-        "close": 49.43,
-        "value": 49.43,
+        "close": 49.42,
+        "value": 49.42,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-11-15T00:00:00Z",
-        "open": 49.43,
+        "open": 49.42,
         "high": 52.74,
         "low": 44.27,
         "close": 49.47,
@@ -2614,7 +2614,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-16T00:00:00Z",
         "open": 49.47,
-        "high": 52.67,
+        "high": 52.69,
         "low": 44.25,
         "close": 49.46,
         "value": 49.46,
@@ -2624,17 +2624,17 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-17T00:00:00Z",
         "open": 49.46,
-        "high": 52.62,
+        "high": 52.64,
         "low": 44.22,
-        "close": 49.49,
-        "value": 49.49,
+        "close": 49.48,
+        "value": 49.48,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-11-18T00:00:00Z",
-        "open": 49.49,
-        "high": 52.52,
+        "open": 49.48,
+        "high": 52.53,
         "low": 44.08,
         "close": 49.48,
         "value": 49.48,
@@ -2644,7 +2644,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-19T00:00:00Z",
         "open": 49.48,
-        "high": 52.6,
+        "high": 52.59,
         "low": 44.04,
         "close": 49.52,
         "value": 49.52,
@@ -2654,7 +2654,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-20T00:00:00Z",
         "open": 49.52,
-        "high": 52.54,
+        "high": 52.53,
         "low": 44.01,
         "close": 49.46,
         "value": 49.46,
@@ -2674,7 +2674,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-22T00:00:00Z",
         "open": 49.43,
-        "high": 52.68,
+        "high": 52.67,
         "low": 44.03,
         "close": 49.44,
         "value": 49.44,
@@ -2684,7 +2684,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-23T00:00:00Z",
         "open": 49.44,
-        "high": 52.7,
+        "high": 52.69,
         "low": 44.04,
         "close": 49.46,
         "value": 49.46,
@@ -2696,14 +2696,14 @@ window.EROS_DATA = {
         "open": 49.46,
         "high": 52.82,
         "low": 44.06,
-        "close": 49.46,
-        "value": 49.46,
+        "close": 49.47,
+        "value": 49.47,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-11-25T00:00:00Z",
-        "open": 49.46,
+        "open": 49.47,
         "high": 52.82,
         "low": 44.03,
         "close": 49.38,
@@ -2714,7 +2714,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-26T00:00:00Z",
         "open": 49.38,
-        "high": 52.85,
+        "high": 52.86,
         "low": 44.0,
         "close": 49.32,
         "value": 49.32,
@@ -2734,8 +2734,8 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-28T00:00:00Z",
         "open": 49.29,
-        "high": 52.89,
-        "low": 43.99,
+        "high": 52.88,
+        "low": 44.0,
         "close": 49.28,
         "value": 49.28,
         "coverage": 21,
@@ -2744,7 +2744,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-29T00:00:00Z",
         "open": 49.28,
-        "high": 52.88,
+        "high": 52.89,
         "low": 44.01,
         "close": 49.28,
         "value": 49.28,
@@ -2754,8 +2754,8 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-11-30T00:00:00Z",
         "open": 49.28,
-        "high": 52.85,
-        "low": 44.06,
+        "high": 52.86,
+        "low": 44.07,
         "close": 49.24,
         "value": 49.24,
         "coverage": 21,
@@ -2764,17 +2764,17 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-12-01T00:00:00Z",
         "open": 49.24,
-        "high": 52.88,
+        "high": 52.89,
         "low": 44.04,
-        "close": 49.23,
-        "value": 49.23,
+        "close": 49.22,
+        "value": 49.22,
         "coverage": 21,
         "category_coverage": 4
       },
       {
         "timestamp": "2026-12-02T00:00:00Z",
-        "open": 49.23,
-        "high": 52.8,
+        "open": 49.22,
+        "high": 52.81,
         "low": 43.95,
         "close": 49.22,
         "value": 49.22,
@@ -2804,7 +2804,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-12-05T00:00:00Z",
         "open": 49.18,
-        "high": 52.64,
+        "high": 52.65,
         "low": 43.93,
         "close": 49.2,
         "value": 49.2,
@@ -2814,7 +2814,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-12-06T00:00:00Z",
         "open": 49.2,
-        "high": 52.6,
+        "high": 52.59,
         "low": 43.96,
         "close": 49.18,
         "value": 49.18,
@@ -2824,7 +2824,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-12-07T00:00:00Z",
         "open": 49.18,
-        "high": 52.62,
+        "high": 52.61,
         "low": 43.96,
         "close": 49.18,
         "value": 49.18,
@@ -2834,7 +2834,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-12-08T00:00:00Z",
         "open": 49.18,
-        "high": 52.62,
+        "high": 52.61,
         "low": 43.97,
         "close": 49.16,
         "value": 49.16,
@@ -2844,7 +2844,7 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-12-09T00:00:00Z",
         "open": 49.16,
-        "high": 52.62,
+        "high": 52.61,
         "low": 44.05,
         "close": 49.15,
         "value": 49.15,
@@ -2854,16 +2854,26 @@ window.EROS_DATA = {
       {
         "timestamp": "2026-12-10T00:00:00Z",
         "open": 49.15,
-        "high": 52.6,
+        "high": 52.59,
         "low": 44.05,
         "close": 49.11,
         "value": 49.11,
         "coverage": 21,
         "category_coverage": 4
+      },
+      {
+        "timestamp": "2026-12-11T00:00:00Z",
+        "open": 49.11,
+        "high": 52.56,
+        "low": 44.11,
+        "close": 49.13,
+        "value": 49.13,
+        "coverage": 21,
+        "category_coverage": 4
       }
     ],
     "value": 49.1,
-    "change_24h": -0.0
+    "change_24h": 0.0
   },
   "refresh_errors": [
     "CDC marriage rate: HTTP Error 403: Forbidden",
@@ -4409,6 +4419,13 @@ window.EROS_DATA = {
     },
     {
       "timestamp": "2026-12-11T01:38:27.206488+00:00",
+      "value": 32.4,
+      "kind": "observed",
+      "coverage": 1.0,
+      "method_version": "headline-ehi-v2"
+    },
+    {
+      "timestamp": "2026-12-12T01:36:56.666367+00:00",
       "value": 32.4,
       "kind": "observed",
       "coverage": 1.0,
